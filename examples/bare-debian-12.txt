@@ -1,0 +1,15 @@
+FAIL  no firewall found (ufw, firewalld or an nftables drop policy)
+FAIL  other ports listen on the network: 5355 (each one is reachable unless a firewall outside this server blocks it)
+SKIP  Docker is not installed or not running: the four container checks were not run
+FAIL  SSH accepts passwords
+FAIL  SSH lets root log in with a key (use a named admin user and sudo instead)
+FAIL  nothing blocks repeated SSH login attempts (fail2ban or CrowdSec)
+PASS  security updates install by themselves
+FAIL  no scheduled backup job was found (timers and cron were searched for backup, restic, borg, rclone, pg_dump)
+PASS  no .env secrets file is readable by every user
+PASS  no reboot is waiting
+PASS  the system disk is 6% full
+FAIL  https://app.proof-run.example does not answer (status 000)
+FAIL  plain HTTP is not redirected to HTTPS (status 000)
+8 check(s) failed
+

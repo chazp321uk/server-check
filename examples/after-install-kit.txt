@@ -1,0 +1,18 @@
+PASS  the firewall is on and denies incoming by default
+PASS  only SSH, 80 and 443 listen on the network
+PASS  no container publishes a port to the internet except 80 and 443
+PASS  the Docker control port is not open
+PASS  every container is running
+PASS  every running container restarts by itself after a crash or reboot
+PASS  SSH refuses passwords (keys only)
+PASS  SSH refuses root
+PASS  fail2ban watches SSH
+PASS  security updates install by themselves
+PASS  a scheduled backup job exists (whether it restores was NOT tested)
+PASS  no .env secrets file is readable by every user
+PASS  no reboot is waiting
+PASS  the system disk is 18% full
+PASS  https://app.proof-run.example answers (status 302)
+PASS  plain HTTP is redirected to HTTPS
+0 check(s) failed
+
